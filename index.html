@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Anis Nur | Information Systems Portfolio</title>
+  <title>Nur Anis | Information Systems Portfolio</title>
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -176,6 +176,15 @@
       border-radius: 2px;
     }
 
+    .section-subtitle {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      color: #fff;
+      margin: 40px 0 20px;
+      padding-left: 10px;
+      border-left: 4px solid var(--primary-gold);
+    }
+
     /* --- About --- */
     .about-content {
       background: var(--card-bg);
@@ -227,7 +236,7 @@
     .project-img-wrapper img {
       width: 100%;
       height: 100%;
-      object-fit: cover; /* Changed to cover for better aesthetics */
+      object-fit: cover;
       transition: transform 0.5s;
       cursor: pointer;
     }
@@ -286,6 +295,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
       gap: 25px;
+      margin-bottom: 40px;
     }
 
     .skill-card {
@@ -324,6 +334,19 @@
       font-size: 0.85rem;
       color: #eee;
     }
+
+    /* Professional Skills Specifics */
+    .prof-skill-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .prof-skill-item:last-child { border-bottom: none; margin-bottom: 0; }
+    .prof-skill-item i { color: var(--primary-gold); font-size: 1.1rem; width: 25px; text-align: center;}
+    .prof-skill-item span { color: #ddd; font-size: 0.95rem; }
 
     /* --- Contact --- */
     .contact-container {
@@ -379,7 +402,7 @@
     @media (max-width: 768px) {
       .hero h1 { font-size: 2.5rem; }
       header { padding: 20px; }
-      nav { display: none; } /* Simplified for brevity - usually toggle menu here */
+      nav { display: none; }
     }
   </style>
 </head>
@@ -492,7 +515,10 @@
 
   <!-- Skills / Resume -->
   <section id="resume">
-    <h2>Technical Arsenal</h2>
+    <h2>Skills & Expertise</h2>
+    
+    <!-- Technical Skills -->
+    <h3 class="section-subtitle">Technical Arsenal</h3>
     <div class="skills-grid">
       
       <div class="skill-card">
@@ -525,7 +551,6 @@
           <span class="skill-tag">MongoDB</span>
           <span class="skill-tag">Oracle</span>
           <span class="skill-tag">PL/SQL</span>
-          <span class="skill-tag">Prolog</span>
         </div>
       </div>
 
@@ -536,11 +561,47 @@
           <span class="skill-tag">Git/GitHub</span>
           <span class="skill-tag">Figma</span>
           <span class="skill-tag">VS Code</span>
-          <span class="skill-tag">Apache NetBeans IDE</span>
-          <span class="skill-tag">InfinityFree</span>
-          <span class="skill-tag">Wix</span>
-          <span class="skill-tag">phpMyAdmin</span>
-          <span class="skill-tag">XAMPP</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEW SECTION: Professional Skills -->
+    <h3 class="section-subtitle">Professional Workflow</h3>
+    <div class="skills-grid">
+      
+      <div class="skill-card">
+        <h3><i class="fas fa-project-diagram"></i> Analysis & Design</h3>
+        <div class="prof-skill-item">
+          <i class="fas fa-sitemap"></i>
+          <span>System Analysis & Design</span>
+        </div>
+        <div class="prof-skill-item">
+          <i class="fas fa-database"></i>
+          <span>Database Design (ERD, Normalization)</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3><i class="fas fa-tasks"></i> Management</h3>
+        <div class="prof-skill-item">
+          <i class="fas fa-clipboard-check"></i>
+          <span>Project Management</span>
+        </div>
+        <div class="prof-skill-item">
+          <i class="fas fa-file-alt"></i>
+          <span>Technical Documentation</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <h3><i class="fas fa-bug"></i> Quality Assurance</h3>
+        <div class="prof-skill-item">
+          <i class="fas fa-bug"></i>
+          <span>Debugging & Troubleshooting</span>
+        </div>
+        <div class="prof-skill-item">
+          <i class="fas fa-code-branch"></i>
+          <span>Version Control (Git)</span>
         </div>
       </div>
 
@@ -731,13 +792,11 @@
       textElement.textContent = letter;
       if (letter.length === currentText.length) {
         setTimeout(() => {
-          // Pause at end of word, then delete (simple implementation: just jump to next for now or add delete logic)
-          // For simplicity in this block, we just wait and clear
           count++;
           index = 0;
         }, 2000);
       }
-      setTimeout(type, 100); // Typing speed
+      setTimeout(type, 100); 
     })();
 
 
@@ -755,7 +814,7 @@
     });
 
 
-    // --- 4. Modal Logic (Preserved from your code) ---
+    // --- 4. Modal Logic ---
     const modal = document.getElementById("imageModal");
     const modalImg = document.getElementById("modalImg");
     const captionText = document.getElementById("caption");
@@ -783,4 +842,3 @@
   </script>
 </body>
 </html>
-```
